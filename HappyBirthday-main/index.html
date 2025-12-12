@@ -1,142 +1,285 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Happy Birthday!!! :)</title>
-  <link href="https://fonts.googleapis.com/css?family=Work+Sans:300,400" rel="stylesheet">
-  <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
-  <link rel="stylesheet" href="style/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Portfolio - Graphic Designer</title>
+    <meta name="description" content="Professional graphic designer portfolio showcasing creative design work, branding, and visual identity projects.">
+    <link rel="stylesheet" href="style/style.css">
 </head>
-
 <body>
-  <button id="playPauseButton" class="play-pause"></button>
-  <div class="startSign">
-    <p class="two">Warm reminder: Wear headphones and play music for the best experience 😊</p>
-    
-    <p id="startButton" class="two button">Siap? Gasss！</p>
-  </div>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Designer</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
-  <div class="container">
-    <div class="one">
-      <h1 class="one">
-        <span data-node-name="greeting">Hey</span>
-        <span data-node-name="name">Lydia</span>
-      </h1>
-      <p class="two" data-node-name="greetingText">I really like your name btw!</p>
-    </div>
-    <div class="three">
-      <p data-node-name="text1">It's your birthday!!! :D</p>
-    </div>
-    <div class="four">
-      <div class="text-box">
-        <p class="hbd-chatbox" data-node-name="textInChatBox">Happy birthday to you!! Yeee! Many many happy blah...</p>
-        <p class="fake-btn" data-node-name="sendButtonLabel">Send</p>
-      </div>
-    </div>
-    <div class="five">
-      <p class="idea-1" data-node-name="text2">That's what I was going to do.</p>
-      <p class="idea-2" data-node-name="text3">But then I stopped.</p>
-      <p class="idea-3">
-        <span data-node-name="text4">I realised, I wanted to do something</span>
-        <strong data-node-name="text4Adjective">special</strong>.
-      </p>
-      <p class="idea-4" data-node-name="text5Entry">Because,</p>
-      <p class="idea-5">
-        <span data-node-name="text5Content">You are Special</span>
-        <span class="smiley" data-node-name="smiley">:)</span>
-      </p>
-      <p class="idea-6">
-        <span data-node-name="bigTextPart1">S</span>
-        <span data-node-name="bigTextPart2">O</span>
-      </p>
-    </div>
-    <div class="six">
-      <img src="img/jing.jpg" alt="" class="lydia-dp" data-node-name="imagePath">
-      <img src="img/hat.svg" alt="" class="hat">
-      <div class="wish">
-        <h3 class="wish-hbd" data-node-name="wishHeading">Happy Birthday!</h3>
-        <h5 data-node-name="wishText">May the js.prototypes always be with you! ;)</h5>
-      </div>
-    </div>
-    <div class="seven">
-      <div class="baloons">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon2.svg" alt="">
-        <img src="img/ballon1.svg" alt="">
-        <img src="img/ballon3.svg" alt="">
-      </div>
-    </div>
-    <div class="eight">
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="20" cy="20" r="20" />
-      </svg>
-    </div>
-    <div class="nine">
-      <p data-node-name="outroText">Okay, now come back and tell me if you liked it.</p>
-      <p id="replay" data-node-name="replayText">Or click, if you want to watch it again.</p>
-      <p class="last-smile" data-node-name="outroSmiley">:)</p>
-    </div>
-    <canvas id="fireworksCanvas"></canvas>
-  </div>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Creative Graphic Designer</h1>
+            <p class="hero-subtitle">Transforming ideas into visual masterpieces</p>
+            <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Hello, I'm a passionate graphic designer</h3>
+                    <p>With over 5 years of experience in the design industry, I specialize in creating compelling visual narratives that resonate with audiences. My approach combines creativity with strategic thinking to deliver designs that not only look beautiful but also achieve business objectives.</p>
+                    <p>I believe in the power of design to communicate, inspire, and transform. Every project is an opportunity to push creative boundaries and craft something truly unique.</p>
+                    
+                    <div class="skills">
+                        <h4>Skills & Expertise</h4>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">🎨</div>
+                                <h5>Brand Identity</h5>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">📱</div>
+                                <h5>UI/UX Design</h5>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">✏️</div>
+                                <h5>Illustration</h5>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">📐</div>
+                                <h5>Print Design</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="experience">
+                        <h4>Experience Highlights</h4>
+                        <div class="experience-item">
+                            <h5>Senior Graphic Designer</h5>
+                            <p class="company">Creative Agency Inc. (2020 - Present)</p>
+                            <p>Leading design projects for major brands, managing creative direction and team collaboration.</p>
+                        </div>
+                        <div class="experience-item">
+                            <h5>Graphic Designer</h5>
+                            <p class="company">Design Studio XYZ (2018 - 2020)</p>
+                            <p>Developed comprehensive brand identities and marketing materials for diverse clients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-subtitle">A selection of my recent work</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>Brand Identity</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Modern Brand Identity</h3>
+                        <p class="portfolio-category">Branding</p>
+                        <p>Complete brand identity system for a tech startup, including logo, color palette, and brand guidelines.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>Mobile App</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fitness App UI Design</h3>
+                        <p class="portfolio-category">UI/UX Design</p>
+                        <p>User-friendly mobile app interface design focused on wellness and user engagement.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>Packaging</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Product Packaging Design</h3>
+                        <p class="portfolio-category">Print Design</p>
+                        <p>Eye-catching packaging design for an organic skincare brand.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span>Logo Design</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Restaurant Logo & Branding</h3>
+                        <p class="portfolio-category">Logo Design</p>
+                        <p>Modern logo and brand materials for a contemporary dining establishment.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span>Web Design</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-commerce Website</h3>
+                        <p class="portfolio-category">Web Design</p>
+                        <p>Clean and intuitive website design for an online fashion retailer.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                            <span>Editorial</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Magazine Layout Design</h3>
+                        <p class="portfolio-category">Editorial Design</p>
+                        <p>Sophisticated layout design for a lifestyle magazine's special edition.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">What I can do for you</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Brand Identity</h3>
+                    <p>Create comprehensive brand identities that capture your essence and resonate with your target audience. Including logo design, color schemes, typography, and brand guidelines.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Logo Design</h3>
+                    <p>Design unique, memorable logos that represent your brand's values and make a lasting impression. Professional logo packages with multiple concepts and revisions.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Craft intuitive and engaging user interfaces for web and mobile applications. Focus on user experience, accessibility, and visual appeal to drive user satisfaction.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3>Print Design</h3>
+                    <p>Design professional print materials including brochures, flyers, business cards, posters, and packaging. High-quality designs ready for print production.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🖼️</div>
+                    <h3>Social Media Graphics</h3>
+                    <p>Create eye-catching graphics for social media platforms that enhance your online presence and engagement. Custom templates and content designs.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Illustration</h3>
+                    <p>Bring your ideas to life with custom illustrations, icons, and graphics. Unique visual elements that add character and personality to your brand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's bring your vision to life</p>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <strong>Email</strong>
+                            <p>hello@designer.com</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Location</strong>
+                            <p>Available for remote work worldwide</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Response Time</strong>
+                            <p>Within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Graphic Designer Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script/main.js"></script>
 </body>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.3/TweenMax.min.js"></script>
-<script type="application/javascript" src="script/main.js"></script>
-<script type="application/javascript" src="script/firework.js"></script>
 </html>
